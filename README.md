@@ -7,6 +7,11 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green.svg" /></a>
 </div>
 
+<p align="center">
+  <a href="https://github.com/Luo-root/pulsar/stargazers"><img src="https://img.shields.io/github/stars/Luo-root/pulsar?style=social" alt="Stars"></a>
+  <a href="https://github.com/Luo-root/pulsar/graphs/contributors"><img src="https://img.shields.io/github/contributors/Luo-root/pulsar?style=social" alt="Contributors"></a>
+</p>
+
 <br />
 
 **English** | [中文](README_zh.md)
@@ -34,3 +39,13 @@ Two properties worth stating up front:
 ## License
 
 [MIT](LICENSE)
+
+## ⭐ 支持 pulsar
+
+本地优先的 AI harness 与 Agent 编排器：工作流、插件，以及基于 ACP 的 Agent 派发。
+
+如果你正在搭 Agent 运行时，或者需要一个能本地跑起来的工作流编排层，Star 一下能帮它被更多人看到 —— 对个人维护的开源项目帮助很大。
+
+- 遇到问题或想要功能：[提交 issue](https://github.com/Luo-root/pulsar/issues)
+- 觉得好用但暂时没需求：点右上角的 ⭐ 就够了
+- 想参与开发：[贡献指南](CONTRIBUTING.md)
